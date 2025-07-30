@@ -1,0 +1,18 @@
+<div>
+    <label for="intInput">Enter a number (0-100): </label>
+    <input id="intInput" type="number" min="0" max="100" [(ngModel)]="inputValue" />
+    <button (click)="Split()">Split</button>
+</div>
+<bryntum-scheduler-pro
+    #schedulerPro
+    [columns]="schedulerProProps.columns!"
+    [rowHeight]="schedulerProProps.rowHeight!"
+    [barMargin]="schedulerProProps.barMargin!"
+    [treeFeature]="schedulerProProps.treeFeature!"
+    [percentBarFeature]="false"
+    [dependenciesFeature]="schedulerProProps.dependenciesFeature!"
+    [tbar]="schedulerProProps.tbar!"
+    useInitialAnimation="slide-from-left"
+    [timeRangesFeature]="true"
+    [project]="schedulerProProps.project!"
+></bryntum-scheduler-pro>

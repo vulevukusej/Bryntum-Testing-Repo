@@ -1,0 +1,62 @@
+$fa-font-path: "../../fonts";
+$roboto-font-path: "../../../fonts";
+
+@import "@bryntum/core-thin/sass/themes/classic-dark.scss";
+@import "@bryntum/grid-thin/sass/themes/classic-dark.scss";
+@import "@bryntum/scheduler-thin/sass/themes/classic-dark.scss";
+@import "@bryntum/schedulerpro-thin/sass/themes/classic-dark.scss";
+
+.b-sch-event {
+    border-radius: 3px;
+}
+
+.b-highlighting {
+    .b-sch-event {
+        opacity: 0.2;
+
+        &.b-match {
+            opacity: 1 !important;
+            box-shadow: 0 0 10px red;
+        }
+    }
+}
+
+bryntum-scheduler-pro {
+    width: 100%;
+
+    * {
+        font-family: "Helvetica Neue", "Segoe UI", helvetica, verdana, sans-serif !important;
+        font-size: 12px !important;
+    }
+}
+
+.b-sch-event-wrap .b-sch-event {
+    opacity: 0.7;
+    border-radius: 2px;
+
+    .b-sch-event-content {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        padding: 0 0.3em;
+
+        .desc {
+            flex: 1;
+            text-align: center;
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+    }
+}
+
+.b-task-percent-bar {
+    background-color: currentColor;
+    mix-blend-mode: multiply;
+}
+
+.color-box {
+    width: 1em;
+    height: 1em;
+    margin-inline-end: 0.5em;
+    border-radius: 2px;
+}
