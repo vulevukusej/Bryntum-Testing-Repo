@@ -1,9 +1,12 @@
 import { StringHelper } from "@bryntum/core-thin";
 import { BryntumSchedulerProProps } from "@bryntum/schedulerpro-angular-thin";
 import { SchedulerPro } from "@bryntum/schedulerpro-thin";
+import { Pan } from '@bryntum/scheduler-thin';
+void Pan;
 
 export const schedulerProProps: BryntumSchedulerProProps = {
     treeFeature: true,
+    panFeature: true,
     rowReorderFeature: true,
     dependenciesFeature: {
         // Rounded line joints

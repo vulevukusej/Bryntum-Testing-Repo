@@ -1,19 +1,24 @@
 {
     "project": {
-        "id": "69814dca-40d3-4320-bc57-0044c93c9839",
-        "name": "(Duplicate)(Duplicate)Progress",
-        "calendar": "f0d76f3b-9a78-476d-876b-682015f9b75f"
+        "id": "c252964f-dc98-42f4-a7b6-aab6cfc6ff97",
+        "name": "Vukas",
+        "calendar": "721a9f4a-1079-4871-a45e-9d9afad13c20",
+        "propertyDefinitionsForTaskGeneration": [],
+        "ganttColumnForResourceAssignment": "Subcontractor",
+        "linkedScheduleId": "aba3e6ac-c623-4c6c-b24f-cd3a42008e9f",
+        "generateDependencies": true,
+        "autoMergeAdjacentSegments": false
     },
     "calendars": {
         "rows": [
             {
-                "id": "f0d76f3b-9a78-476d-876b-682015f9b75f",
+                "id": "721a9f4a-1079-4871-a45e-9d9afad13c20",
                 "unspecifiedTimeIsWorking": true,
                 "name": "Default Calendar",
                 "intervals": [
                     {
-                        "id": "8f7eb5b2-eb36-46ce-be3c-b7c86311bf39",
-                        "compositeCode": "a80fae60-6e20-4bc4-9c77-69b57b77b970",
+                        "id": "d47e8f9d-48bd-4015-9d70-f26b0d8a784e",
+                        "compositeCode": "17d613e1-fd28-45a9-abd6-086c810b455e",
                         "name": "Default Working Week",
                         "startDate": "2000-01-01T00:00:00.0000000Z",
                         "endDate": "2050-01-01T23:59:59.0000000Z",
@@ -23,8 +28,8 @@
                         "type": "Week"
                     },
                     {
-                        "id": "b580c2c6-7e9b-4656-8022-d9d24a7a73a2",
-                        "compositeCode": "a80fae60-6e20-4bc4-9c77-69b57b77b970",
+                        "id": "86e3301b-3264-4930-ad01-822b2be8381a",
+                        "compositeCode": "17d613e1-fd28-45a9-abd6-086c810b455e",
                         "name": "Default Working Week",
                         "startDate": "2000-01-01T00:00:00.0000000Z",
                         "endDate": "2050-01-01T23:59:59.0000000Z",
@@ -33,8 +38,8 @@
                         "type": "Week"
                     },
                     {
-                        "id": "e62d04c4-8be8-455a-b766-393e34a00561",
-                        "compositeCode": "a80fae60-6e20-4bc4-9c77-69b57b77b970",
+                        "id": "5bbb6e37-b172-45d6-9d7f-04089b5aa714",
+                        "compositeCode": "17d613e1-fd28-45a9-abd6-086c810b455e",
                         "name": "Default",
                         "startDate": "2000-01-01T00:00:00.0000000Z",
                         "endDate": "2050-01-01T23:59:59.0000000Z",
@@ -43,8 +48,7 @@
                         "isWorking": false,
                         "type": "Week"
                     }
-                ],
-                "parentId": "ed1ba5c9-63e9-4c4b-9c8c-d367e355ce63"
+                ]
             }
         ]
     },
@@ -54,494 +58,69 @@
     "events": {
         "rows": [
             {
-                "id": "3eaa7872-0a41-46ce-b141-abb9783cc905",
-                "name": "Site Preparation",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-01-06T09:00:00.0000000Z",
-                "endDate": "2025-01-09T17:00:00.0000000Z",
-                "ganttTaskId": "e07276ce-80d5-4a21-b648-8b542476ffc2",
-                "segments": [],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "885125bd-d02d-40b2-8ea8-de6ebf50bcc7",
-                "name": "A1010130 Pile Caps",
-                "duration": 88,
-                "durationUnit": "hour",
-                "startDate": "2025-01-10T09:00:00.0000000Z",
-                "endDate": "2025-01-24T17:00:00.0000000Z",
-                "ganttTaskId": "84d0ddc1-f3d9-47a5-8bcd-a0bc5e590b2f",
-                "segments": [
-                    {
-                        "id": "7069e22e-51fa-447a-996f-62a87bbe535d",
-                        "segmentIndex": 0,
-                        "startDate": "2025-01-10T09:00:00.0000000Z",
-                        "endDate": "2025-01-10T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "76c99f77-b000-4208-99a3-520161af0085",
-                        "segmentIndex": 1,
-                        "startDate": "2025-01-13T09:00:00.0000000Z",
-                        "endDate": "2025-01-17T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "08b9b150-d09e-41a0-94ca-6e021aa9e7aa",
-                        "segmentIndex": 2,
-                        "startDate": "2025-01-20T09:00:00.0000000Z",
-                        "endDate": "2025-01-24T17:00:00.0000000Z",
-                        "readOnly": true
-                    }
-                ],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "fb43d598-1c37-40bb-b10d-501b19befc20",
-                "name": "A1010130 Pile Caps",
-                "duration": 100,
-                "durationUnit": "hour",
-                "startDate": "2025-01-27T09:00:00.0000000Z",
-                "endDate": "2025-02-12T13:00:00.0000000Z",
-                "ganttTaskId": "f75ee1e8-d389-4f9e-84fe-883fbafaba19",
-                "segments": [
-                    {
-                        "id": "f7d30e28-0c3c-44d7-9e3e-068148dc0ed8",
-                        "segmentIndex": 0,
-                        "startDate": "2025-01-27T09:00:00.0000000Z",
-                        "endDate": "2025-01-31T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "b74dee14-b8ba-489a-85c3-de7be8c0bb8f",
-                        "segmentIndex": 1,
-                        "startDate": "2025-02-03T09:00:00.0000000Z",
-                        "endDate": "2025-02-07T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "2f91687d-ce3f-4131-b2f7-fad49a78b439",
-                        "segmentIndex": 2,
-                        "startDate": "2025-02-10T09:00:00.0000000Z",
-                        "endDate": "2025-02-12T13:00:00.0000000Z",
-                        "readOnly": true
-                    }
-                ],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "e6c98f9e-c356-46ee-9a39-5f8b627e931e",
-                "name": "A1010130 Pile Caps",
-                "duration": 72,
-                "durationUnit": "hour",
-                "startDate": "2025-02-04T09:00:00.0000000Z",
-                "endDate": "2025-02-14T17:00:00.0000000Z",
-                "constraintDate": "2025-02-04T09:00:00.0000000Z",
-                "constraintType": "startnoearlierthan",
-                "ganttTaskId": "27acedb3-857a-45d0-8952-17ba878e00f9",
-                "segments": [
-                    {
-                        "id": "636b17e7-6fc3-4bac-8eac-3e8946eb8d9d",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-04T09:00:00.0000000Z",
-                        "endDate": "2025-02-07T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "e718622e-4eea-4d2c-9507-cfc63520c173",
-                        "segmentIndex": 1,
-                        "startDate": "2025-02-10T09:00:00.0000000Z",
-                        "endDate": "2025-02-14T17:00:00.0000000Z",
-                        "readOnly": true
-                    }
-                ],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "d8d1e444-68ba-4682-9af1-1c814e00f6b6",
-                "name": "A1020210 Grade Beams - CIP",
-                "duration": 16,
-                "durationUnit": "hour",
-                "startDate": "2025-02-17T09:00:00.0000000Z",
-                "endDate": "2025-02-18T17:00:00.0000000Z",
-                "constraintDate": "2025-02-17T09:00:00.0000000Z",
-                "constraintType": "startnoearlierthan",
-                "ganttTaskId": "41054dfb-36ef-41b7-bc89-090aaaef9ec2",
-                "segments": [],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "da0240c3-0e33-403f-9c0c-a8fac6c271be",
-                "name": "A1030200 Structural Slab on Grade",
-                "duration": 56,
-                "durationUnit": "hour",
-                "startDate": "2025-02-19T09:00:00.0000000Z",
-                "endDate": "2025-02-28T17:00:00.0000000Z",
-                "constraintDate": "2025-02-19T09:00:00.0000000Z",
-                "constraintType": "startnoearlierthan",
-                "ganttTaskId": "5c53cb33-2fb6-45f8-8c8d-ad5f5a57ca3a",
-                "segments": [
-                    {
-                        "id": "7c0c4dd3-4100-4bcb-ad85-f68f57bdf7f3",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-19T09:00:00.0000000Z",
-                        "endDate": "2025-02-20T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "2d4b40c3-47eb-417d-a0bc-00543e6e64a5",
-                        "segmentIndex": 1,
-                        "startDate": "2025-02-24T09:00:00.0000000Z",
-                        "endDate": "2025-02-28T17:00:00.0000000Z",
-                        "readOnly": true
-                    }
-                ],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "3d0e420d-a45b-42e4-9021-dc39401f70d8",
-                "name": "A1020210 Grade Beams - CIP",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-02-21T09:00:00.0000000Z",
-                "endDate": "2025-02-28T17:00:00.0000000Z",
-                "ganttTaskId": "855b321d-9a48-41c7-b0ba-567835d8f047",
-                "segments": [
-                    {
-                        "id": "50cebfa1-c5ca-427a-a6e5-ebce6d40e877",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-21T09:00:00.0000000Z",
-                        "endDate": "2025-02-21T17:00:00.0000000Z"
-                    },
-                    {
-                        "id": "aef6df0f-fb30-49df-bb14-cc7b98b2e6f3",
-                        "segmentIndex": 1,
-                        "startDate": "2025-02-26T09:00:00.0000000Z",
-                        "endDate": "2025-02-28T17:00:00.0000000Z",
-                        "readOnly": true
-                    }
-                ],
-                "percentDone": 100,
-                "readOnly": true
-            },
-            {
-                "id": "06b7a896-7eaa-41d7-8f33-1964859320d9",
-                "name": "03 21 - Reinforcing steel",
-                "duration": 31.9,
-                "durationUnit": "hour",
-                "startDate": "2025-02-26T09:00:00.0000000Z",
-                "endDate": "2025-03-06T10:30:00.0000000Z",
-                "ganttTaskId": "cb3f581c-0f7d-4620-8e8b-9a55134e35b0",
-                "segments": [
-                    {
-                        "id": "aee77416-0818-4335-96f7-8f7a10ee3a3a",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-26T09:00:00.0000000Z",
-                        "endDate": "2025-02-26T15:24:00.0000000Z"
-                    },
-                    {
-                        "id": "1aa73263-4b25-40f2-a919-cad3f655224a",
-                        "segmentIndex": 1,
-                        "startDate": "2025-03-03T09:00:00.0000000Z",
-                        "endDate": "2025-03-06T10:30:00.0000000Z"
-                    }
-                ],
-                "percentDone": 20
-            },
-            {
-                "id": "b6e8bddb-4db8-469c-8cac-1ae78e71b030",
-                "name": "03 21 -  Reinforcing steel",
-                "duration": 31.9,
-                "durationUnit": "hour",
-                "startDate": "2025-02-26T09:00:00.0000000Z",
-                "endDate": "2025-03-06T10:30:00.0000000Z",
-                "ganttTaskId": "7bd2c4d7-a977-451e-bba8-09cbe615f143",
-                "segments": [
-                    {
-                        "id": "1ea4beb4-2f3f-4973-9eed-aafc08af52f2",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-26T09:00:00.0000000Z",
-                        "endDate": "2025-02-26T15:24:00.0000000Z"
-                    },
-                    {
-                        "id": "91f7ad9f-fa0a-4514-80d2-f14f18c47b92",
-                        "segmentIndex": 1,
-                        "startDate": "2025-03-03T09:00:00.0000000Z",
-                        "endDate": "2025-03-06T10:30:00.0000000Z"
-                    }
-                ],
-                "percentDone": 20
-            },
-            {
-                "id": "7cb452b1-4db4-4f05-9556-59b5ec8db8ac",
-                "name": "03 21 - Reinforcing steel, 04 22 CMU",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-03-03T09:00:00.0000000Z",
-                "endDate": "2025-03-06T17:00:00.0000000Z",
-                "constraintDate": "2025-03-03T09:00:00.0000000Z",
-                "constraintType": "startnoearlierthan",
-                "ganttTaskId": "a74a9447-1c80-4921-a43d-e3946e3462ec",
-                "segments": [],
-                "percentDone": 0
-            },
-            {
-                "id": "887f4326-90fc-4650-9e1b-78e6cf0d8afc",
-                "name": "B2010140 - Ext. Wall - CMU",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-03-03T09:00:00.0000000Z",
-                "endDate": "2025-03-06T17:00:00.0000000Z",
-                "constraintDate": "2025-03-03T09:00:00.0000000Z",
-                "constraintType": "startnoearlierthan",
-                "ganttTaskId": "09d70058-abce-49de-a455-1eba681672b7",
-                "segments": [],
-                "percentDone": 0
-            },
-            {
-                "id": "09d1c7dc-aa24-45be-a8d1-8baeee39d4f6",
-                "name": "B2010142 - Ext. Wall - CMU Cavity",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-03-03T09:00:00.0000000Z",
-                "endDate": "2025-03-06T17:00:00.0000000Z",
-                "constraintDate": "2025-03-03T09:00:00.0000000Z",
-                "constraintType": "startnoearlierthan",
-                "ganttTaskId": "e5336974-1362-4e06-980f-d1039197f799",
-                "segments": [],
-                "percentDone": 0
-            },
-            {
-                "id": "f0b34784-ad00-44e9-ba66-485b28859cbf",
-                "name": "A1030200 Structural Slab on Grade",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-02-26T15:00:00.0000000Z",
-                "endDate": "2025-03-04T17:00:00.0000000Z",
-                "ganttTaskId": "8b5dccca-0732-4246-894c-94e6d5ede334",
-                "segments": [
-                    {
-                        "id": "b278fae7-c357-44c8-8ec7-344c1c8f0a90",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-26T15:00:00.0000000Z",
-                        "endDate": "2025-02-28T15:00:00.0000000Z"
-                    },
-                    {
-                        "id": "39bfaa2f-73d8-49bc-a0db-569b7906882e",
-                        "segmentIndex": 1,
-                        "startDate": "2025-03-03T09:00:00.0000000Z",
-                        "endDate": "2025-03-04T17:00:00.0000000Z"
-                    }
-                ],
-                "percentDone": 50
-            },
-            {
-                "id": "56d7aac0-89e8-4ce6-8309-09f968db773a",
-                "name": "A1020210 Grade Beams - CIP",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-02-26T15:00:00.0000000Z",
-                "endDate": "2025-03-04T17:00:00.0000000Z",
-                "ganttTaskId": "06950c1f-ebfd-45a5-a3d5-df0c2fa8d3ff",
-                "segments": [
-                    {
-                        "id": "26807399-62f5-490b-b36e-d921ad3d7f99",
-                        "segmentIndex": 0,
-                        "startDate": "2025-02-26T15:00:00.0000000Z",
-                        "endDate": "2025-02-28T15:00:00.0000000Z"
-                    },
-                    {
-                        "id": "96d51ef2-3e14-4c5b-a501-0c6ba0267a43",
-                        "segmentIndex": 1,
-                        "startDate": "2025-03-03T09:00:00.0000000Z",
-                        "endDate": "2025-03-04T17:00:00.0000000Z"
-                    }
-                ],
-                "percentDone": 50
-            },
-            {
-                "id": "f50e8919-e88c-4302-8554-8932d09b3187",
-                "name": "03 11 - C.I.P. concrete forms",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-03-06T11:00:00.0000000Z",
-                "endDate": "2025-03-12T11:00:00.0000000Z",
-                "ganttTaskId": "423eeebe-c617-4b7a-8d57-f7c692695fc4",
-                "segments": [],
-                "percentDone": 0
-            },
-            {
-                "id": "f9b612a2-4604-4c2a-8c09-464cbc20ade1",
-                "name": "03 11  - C.I.P. concrete forms",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-03-06T11:00:00.0000000Z",
-                "endDate": "2025-03-12T11:00:00.0000000Z",
-                "ganttTaskId": "d7e72a2f-6334-4a34-b036-a19ae32bac72",
-                "segments": [],
-                "percentDone": 0
-            },
-            {
-                "id": "8f6a1972-9672-4bf8-9671-d7f4c9a4d1f3",
+                "id": "80c23be3-f5f1-48f7-bad0-f6588df5dc2d",
                 "name": "03 11 - C.I.P. concrete forms",
                 "duration": 32,
                 "durationUnit": "hour",
                 "startDate": "2025-03-07T09:00:00.0000000Z",
                 "endDate": "2025-03-12T17:00:00.0000000Z",
                 "ganttTaskId": "8c60ae91-ece6-4408-a262-09b856b630fe",
+                "bimElementIds": [
+                    "01SfNHv5nEReC9M9Bzo7Oy",
+                    "1chZYZQYzAFBMTOxxKEDw5"
+                ],
                 "segments": [],
-                "percentDone": 10
-            },
-            {
-                "id": "e8318b9e-ead0-43c0-93de-344a37fdd61e",
-                "name": "A1030200 Structural Slab on Grade",
-                "duration": 32,
-                "durationUnit": "hour",
-                "startDate": "2025-03-05T09:00:00.0000000Z",
-                "endDate": "2025-03-10T17:00:00.0000000Z",
-                "ganttTaskId": "a03fab30-029e-4f56-a7af-637c94902f1a",
-                "segments": [],
-                "percentDone": 0
+                "percentDone": 10,
+                "progressType": "ByPercentage",
+                "completedBimElementIds": []
             }
         ]
     },
     "resources": {
         "rows": [
             {
-                "id": "a3aa3e8a-b564-4f68-b1ee-a1736ca971bd",
+                "id": "0202c100-1114-4e30-b705-5b1ed3085665",
                 "name": "Locations",
                 "resourceType": "location",
                 "children": [
                     {
-                        "id": "d747ec67-6a37-45a3-b9ec-b77fe85613f9",
-                        "name": "Sub Level",
-                        "eventColor": "blue",
-                        "resourceType": "location",
-                        "children": [
-                            {
-                                "id": "082d6f2d-61d7-49ed-aa18-2e8de04e12b0",
-                                "name": "Exterior Works",
-                                "eventColor": "light-blue",
-                                "resourceType": "location",
-                                "children": [],
-                                "parentId": "d747ec67-6a37-45a3-b9ec-b77fe85613f9",
-                                "readOnly": false,
-                                "orderedParentIndex": 0
-                            },
-                            {
-                                "id": "858737cc-0f40-481d-be63-427ba8feb585",
-                                "name": "Phase1",
-                                "eventColor": "cyan",
-                                "resourceType": "location",
-                                "children": [],
-                                "parentId": "d747ec67-6a37-45a3-b9ec-b77fe85613f9",
-                                "readOnly": false,
-                                "orderedParentIndex": 1
-                            },
-                            {
-                                "id": "7ec0583b-0d6a-4d17-9911-a23e27f53dfb",
-                                "name": "Phase2",
-                                "eventColor": "blue",
-                                "resourceType": "location",
-                                "children": [],
-                                "parentId": "d747ec67-6a37-45a3-b9ec-b77fe85613f9",
-                                "readOnly": false,
-                                "orderedParentIndex": 2
-                            },
-                            {
-                                "id": "a46c85b0-d2fe-43b3-8993-d95012ed2c9e",
-                                "name": "Phase3",
-                                "eventColor": "blue",
-                                "resourceType": "location",
-                                "children": [],
-                                "parentId": "d747ec67-6a37-45a3-b9ec-b77fe85613f9",
-                                "readOnly": false,
-                                "orderedParentIndex": 3
-                            }
-                        ],
-                        "parentId": "a3aa3e8a-b564-4f68-b1ee-a1736ca971bd",
-                        "readOnly": false,
-                        "orderedParentIndex": 0
-                    },
-                    {
-                        "id": "7c8b4621-0496-456a-942f-3d1f7220ff4a",
+                        "id": "a9fff0fb-1e43-4cab-9c43-6ab8ce0bd1ab",
                         "name": "01 - Entry Level",
                         "eventColor": "blue",
                         "resourceType": "location",
                         "children": [
                             {
-                                "id": "c6f06469-4930-468f-a878-3b8713120eec",
+                                "id": "f5d74fcd-ba87-4d1c-8335-3f05c7114ce9",
                                 "name": "Phase1",
                                 "eventColor": "light-blue",
                                 "resourceType": "location",
                                 "children": [],
-                                "parentId": "7c8b4621-0496-456a-942f-3d1f7220ff4a",
+                                "parentId": "a9fff0fb-1e43-4cab-9c43-6ab8ce0bd1ab",
                                 "readOnly": false,
                                 "orderedParentIndex": 0
-                            },
-                            {
-                                "id": "74f18814-70ec-4f29-ac39-e6bf3c0c2cc9",
-                                "name": "Phase2",
-                                "eventColor": "cyan",
-                                "resourceType": "location",
-                                "children": [],
-                                "parentId": "7c8b4621-0496-456a-942f-3d1f7220ff4a",
-                                "readOnly": false,
-                                "orderedParentIndex": 1
-                            },
-                            {
-                                "id": "8b3f92f3-7f6b-499b-b95f-e7a247022907",
-                                "name": "Phase3",
-                                "eventColor": "blue",
-                                "resourceType": "location",
-                                "children": [],
-                                "parentId": "7c8b4621-0496-456a-942f-3d1f7220ff4a",
-                                "readOnly": false,
-                                "orderedParentIndex": 2
                             }
                         ],
-                        "parentId": "a3aa3e8a-b564-4f68-b1ee-a1736ca971bd",
+                        "parentId": "0202c100-1114-4e30-b705-5b1ed3085665",
                         "readOnly": false,
-                        "orderedParentIndex": 1
+                        "orderedParentIndex": 0
                     }
                 ],
                 "readOnly": true
             },
             {
-                "id": "7450e919-ea8d-4b6e-91a2-7ad1f0533152",
+                "id": "2437a679-c256-406e-9675-0366b47a34fd",
                 "name": "Resources",
                 "resourceType": "resource",
                 "children": [
                     {
-                        "id": "a5a24192-ed02-45de-a266-522edd3632c7",
-                        "name": "CoreDig Systems",
+                        "id": "048dc823-5de8-499c-a118-0879a3c9f6a0",
+                        "name": "Struktura Group (Main Contractor)",
                         "eventColor": "blue",
                         "resourceType": "resource",
                         "children": [],
-                        "parentId": "7450e919-ea8d-4b6e-91a2-7ad1f0533152",
+                        "parentId": "2437a679-c256-406e-9675-0366b47a34fd",
                         "readOnly": false,
                         "orderedParentIndex": 0
-                    },
-                    {
-                        "id": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb",
-                        "name": "Gravix Groundworks",
-                        "eventColor": "light-blue",
-                        "resourceType": "resource",
-                        "children": [],
-                        "parentId": "7450e919-ea8d-4b6e-91a2-7ad1f0533152",
-                        "readOnly": false,
-                        "orderedParentIndex": 1
-                    },
-                    {
-                        "id": "1e35ec14-f179-4c14-baec-524a01b93e75",
-                        "name": "Struktura Group (Main Contractor)",
-                        "eventColor": "light-blue",
-                        "resourceType": "resource",
-                        "children": [],
-                        "parentId": "7450e919-ea8d-4b6e-91a2-7ad1f0533152",
-                        "readOnly": false,
-                        "orderedParentIndex": 2
                     }
                 ],
                 "readOnly": true
@@ -551,184 +130,14 @@
     "assignments": {
         "rows": [
             {
-                "id": "98c7885a-6bf1-41d2-9e70-bdfdacc43185",
-                "eventId": "3eaa7872-0a41-46ce-b141-abb9783cc905",
-                "resourceId": "082d6f2d-61d7-49ed-aa18-2e8de04e12b0"
+                "id": "8a42f2fe-e5f8-415e-a41b-fc6bf4a025f1",
+                "eventId": "80c23be3-f5f1-48f7-bad0-f6588df5dc2d",
+                "resourceId": "f5d74fcd-ba87-4d1c-8335-3f05c7114ce9"
             },
             {
-                "id": "390cf1fe-2f50-432b-b4c2-e70a05d606b2",
-                "eventId": "3eaa7872-0a41-46ce-b141-abb9783cc905",
-                "resourceId": "a5a24192-ed02-45de-a266-522edd3632c7"
-            },
-            {
-                "id": "ed5ae3da-3185-4ace-a9f8-653518c8838a",
-                "eventId": "885125bd-d02d-40b2-8ea8-de6ebf50bcc7",
-                "resourceId": "858737cc-0f40-481d-be63-427ba8feb585"
-            },
-            {
-                "id": "1784443d-b4f1-407f-9aae-3f9412ef0c00",
-                "eventId": "885125bd-d02d-40b2-8ea8-de6ebf50bcc7",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "73397bf6-4d60-4a94-bfec-9d6743139e32",
-                "eventId": "fb43d598-1c37-40bb-b10d-501b19befc20",
-                "resourceId": "7ec0583b-0d6a-4d17-9911-a23e27f53dfb"
-            },
-            {
-                "id": "1c1500b4-cb2b-4f96-887b-e7a8225146df",
-                "eventId": "fb43d598-1c37-40bb-b10d-501b19befc20",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "f22e86d8-2406-49a9-bee3-62e57480f793",
-                "eventId": "e6c98f9e-c356-46ee-9a39-5f8b627e931e",
-                "resourceId": "a46c85b0-d2fe-43b3-8993-d95012ed2c9e"
-            },
-            {
-                "id": "0f4a94ad-201f-483a-92ce-2eb8ce4d7504",
-                "eventId": "e6c98f9e-c356-46ee-9a39-5f8b627e931e",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "c8d46a34-0ad5-4de7-8435-d4ca02a5b10d",
-                "eventId": "d8d1e444-68ba-4682-9af1-1c814e00f6b6",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "ddb3eab8-a677-4664-8db8-9f9dc01e319c",
-                "eventId": "d8d1e444-68ba-4682-9af1-1c814e00f6b6",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "524588ad-3c1c-457f-b8cd-0dc592812c6c",
-                "eventId": "da0240c3-0e33-403f-9c0c-a8fac6c271be",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "20213a04-267d-4031-a066-7cefa130ad01",
-                "eventId": "da0240c3-0e33-403f-9c0c-a8fac6c271be",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "bd7353fe-21e9-4df8-af4d-c12b63c2cb0b",
-                "eventId": "3d0e420d-a45b-42e4-9021-dc39401f70d8",
-                "resourceId": "74f18814-70ec-4f29-ac39-e6bf3c0c2cc9"
-            },
-            {
-                "id": "e8e520c8-3359-4397-902c-a61c23e30ef2",
-                "eventId": "3d0e420d-a45b-42e4-9021-dc39401f70d8",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "03bc9eed-b214-4f34-ba81-9e956f64ec52",
-                "eventId": "06b7a896-7eaa-41d7-8f33-1964859320d9",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "7652b09d-57bc-4112-95f4-e525de6d23f8",
-                "eventId": "06b7a896-7eaa-41d7-8f33-1964859320d9",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "3b37f91b-8b9e-4e12-81ad-cc61064b0375",
-                "eventId": "b6e8bddb-4db8-469c-8cac-1ae78e71b030",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "615672b4-da32-4494-9dc5-fcd29844c5ed",
-                "eventId": "b6e8bddb-4db8-469c-8cac-1ae78e71b030",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "4a307272-017f-4b06-891d-8a96c850308a",
-                "eventId": "7cb452b1-4db4-4f05-9556-59b5ec8db8ac",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "a13c26c5-b66e-49dd-b49c-7554a4e94eaa",
-                "eventId": "7cb452b1-4db4-4f05-9556-59b5ec8db8ac",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "9babf88d-65a6-4d3d-a8ec-45f6b2413c02",
-                "eventId": "887f4326-90fc-4650-9e1b-78e6cf0d8afc",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "60edd0e9-3615-4f6d-bc76-f36b26deed5f",
-                "eventId": "887f4326-90fc-4650-9e1b-78e6cf0d8afc",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "e633c17f-8418-46ea-b46c-75b5204c47f6",
-                "eventId": "09d1c7dc-aa24-45be-a8d1-8baeee39d4f6",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "f2e7545e-e357-4b27-baf5-29c92f17de13",
-                "eventId": "09d1c7dc-aa24-45be-a8d1-8baeee39d4f6",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "06154fac-baa3-4332-ba0b-d3d068e027b6",
-                "eventId": "f0b34784-ad00-44e9-ba66-485b28859cbf",
-                "resourceId": "74f18814-70ec-4f29-ac39-e6bf3c0c2cc9"
-            },
-            {
-                "id": "5f2cbef0-a953-4384-978a-0d8d35e6a69c",
-                "eventId": "f0b34784-ad00-44e9-ba66-485b28859cbf",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "cfc27548-34f6-42a0-a5d0-45d9f386796a",
-                "eventId": "56d7aac0-89e8-4ce6-8309-09f968db773a",
-                "resourceId": "8b3f92f3-7f6b-499b-b95f-e7a247022907"
-            },
-            {
-                "id": "712c47b5-2a3e-4da1-93da-f8799ecc62e5",
-                "eventId": "56d7aac0-89e8-4ce6-8309-09f968db773a",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
-            },
-            {
-                "id": "da031e70-21d2-4d56-804b-0dd7fbe4ad79",
-                "eventId": "f50e8919-e88c-4302-8554-8932d09b3187",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "1c663675-c700-4313-b07c-662a7c6ebc32",
-                "eventId": "f50e8919-e88c-4302-8554-8932d09b3187",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "886d9b6a-ecd2-4cd1-889e-8103630d53ed",
-                "eventId": "f9b612a2-4604-4c2a-8c09-464cbc20ade1",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "18b775d5-282c-4760-838f-9e14a3e22c44",
-                "eventId": "f9b612a2-4604-4c2a-8c09-464cbc20ade1",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "5f9803e5-8a8c-4f1f-a1f8-b7152df5665a",
-                "eventId": "8f6a1972-9672-4bf8-9671-d7f4c9a4d1f3",
-                "resourceId": "c6f06469-4930-468f-a878-3b8713120eec"
-            },
-            {
-                "id": "09680b20-0c90-48ca-afb8-59e3b443778b",
-                "eventId": "8f6a1972-9672-4bf8-9671-d7f4c9a4d1f3",
-                "resourceId": "1e35ec14-f179-4c14-baec-524a01b93e75"
-            },
-            {
-                "id": "acc7c078-edef-450c-837b-aa78f37e22d6",
-                "eventId": "e8318b9e-ead0-43c0-93de-344a37fdd61e",
-                "resourceId": "8b3f92f3-7f6b-499b-b95f-e7a247022907"
-            },
-            {
-                "id": "46e87d64-15ca-4d21-b09a-faf094ef9a9d",
-                "eventId": "e8318b9e-ead0-43c0-93de-344a37fdd61e",
-                "resourceId": "1327a251-e8bb-4eab-93dc-aeaa9eb8b6fb"
+                "id": "b3ff0d6b-e228-4e40-b554-9459fe73c209",
+                "eventId": "80c23be3-f5f1-48f7-bad0-f6588df5dc2d",
+                "resourceId": "048dc823-5de8-499c-a118-0879a3c9f6a0"
             }
         ]
     }

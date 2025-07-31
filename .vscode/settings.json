@@ -1,0 +1,4 @@
+{
+    "window.title": "${folderName}" // Optional - simplifies the window title
+}
+

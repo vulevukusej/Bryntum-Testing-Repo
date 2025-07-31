@@ -104,7 +104,7 @@ export class AppComponent implements OnInit, AfterViewInit {
 
             const lastSegment = event.segments[event.segments.length - 1];
             lastSegment.name = event.name;
-            lastSegment.setDuration((lastSegmentDuration * 2) / 2, event.durationUnit);
+            lastSegment.setDuration(lastSegmentDuration, event.durationUnit);
             lastSegment.setStartDate(selectedEntryFinishDate);
 
             this.schedulerPro.project.eventStore.remove(dummyEvent);
